@@ -22,11 +22,8 @@ dist/
 *.egg-info/
 
 # Environment / secrets
-.env
-.env.*
 
 # IDE / editor
-.vscode/
 .idea/
 *.swp
 
@@ -34,3 +31,5 @@ dist/
 .DS_Store
 Thumbs.db
 desktop.ini
+config.bat
+node_modules

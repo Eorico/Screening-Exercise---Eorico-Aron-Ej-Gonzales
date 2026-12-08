@@ -5,6 +5,9 @@ schedule on a diminishing balance, posts payments, and charges a late penalty.
 
 Author: Eorico Aron Ej M. Gonzales
 
+I utilize Claude for my AI assistance in creating and executing the Screening Exercise.
+It helps me in debuggin, solving, and thinking best practices at the same time good approaches.
+
 ## Overview
 
 - Principal: PHP 100,000.00
@@ -154,3 +157,4 @@ Payment 2027-04-25 — 12,000.00
 - `test_last_installment_ends_at_zero` — final balance is exactly 0.00
 - `test_grace_period_waives_penalty` — a payment 3 days late incurs no penalty
 - `test_penalty_after_grace` — a payment 10 days late is penalized (94.56)
+
